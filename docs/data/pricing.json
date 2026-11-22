@@ -1,6 +1,6 @@
 {
   "source": "https://api.teamorouter.com/v1/models/pricing",
-  "updated_at": "2026-11-21T08:15:56Z",
+  "updated_at": "2026-11-22T07:58:15Z",
   "unit": "USD per 1M tokens",
   "fields": {
     "list_cost": "Anthropic 官方价",
@@ -76,12 +76,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 0.31625,
-        "cache_creation_1h": 0.506,
-        "cache_read": 0.0253,
-        "cached_input": 0.0253,
-        "input": 0.253,
-        "output": 1.265
+        "cache_creation": 0.3225,
+        "cache_creation_1h": 0.516,
+        "cache_read": 0.0258,
+        "cached_input": 0.0258,
+        "input": 0.258,
+        "output": 1.29
       },
       "display_name": "Claude Haiku 4.5",
       "id": "claude-haiku-4-5",
@@ -98,12 +98,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 0.305,
-        "cache_creation_1h": 0.488,
-        "cache_read": 0.0244,
-        "cached_input": 0.0244,
-        "input": 0.244,
-        "output": 1.22
+        "cache_creation": 0.33375,
+        "cache_creation_1h": 0.534,
+        "cache_read": 0.0267,
+        "cached_input": 0.0267,
+        "input": 0.267,
+        "output": 1.335
       },
       "display_name": "Claude Haiku 4.5 (20251001)",
       "id": "claude-haiku-4-5-20251001",
@@ -124,12 +124,12 @@
         "threshold_tokens": 100000
       },
       "cost": {
-        "cache_creation": 0.035875,
-        "cache_creation_1h": 0.0574,
-        "cache_read": 0.00287,
-        "cached_input": 0.00287,
-        "input": 0.0287,
-        "output": 0.1435
+        "cache_creation": 0.03575,
+        "cache_creation_1h": 0.0572,
+        "cache_read": 0.00286,
+        "cached_input": 0.00286,
+        "input": 0.0286,
+        "output": 0.143
       },
       "display_name": "Claude Haiku 5.5",
       "id": "claude-haiku-5-5",
