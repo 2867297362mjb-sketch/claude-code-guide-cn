@@ -1,6 +1,6 @@
 {
   "source": "https://api.teamorouter.com/v1/models/pricing",
-  "updated_at": "2027-01-01T08:13:19Z",
+  "updated_at": "2027-01-02T07:42:29Z",
   "unit": "USD per 1M tokens",
   "fields": {
     "list_cost": "Anthropic 官方价",
@@ -10,12 +10,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 3.675,
-        "cache_creation_1h": 5.88,
-        "cache_read": 0.294,
-        "cached_input": 0.294,
-        "input": 2.94,
-        "output": 14.7
+        "cache_creation": 4.5,
+        "cache_creation_1h": 7.2,
+        "cache_read": 0.36,
+        "cached_input": 0.36,
+        "input": 3.6,
+        "output": 18.0
       },
       "display_name": "Claude Fable 5",
       "id": "claude-fable-5",
@@ -32,12 +32,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 4.325,
-        "cache_creation_1h": 6.92,
-        "cache_read": 0.0865,
-        "cached_input": 0.0865,
-        "input": 3.46,
-        "output": 17.3
+        "cache_creation": 3.9125,
+        "cache_creation_1h": 6.26,
+        "cache_read": 0.07825,
+        "cached_input": 0.07825,
+        "input": 3.13,
+        "output": 15.65
       },
       "display_name": "Claude Fable 5.1",
       "id": "claude-fable-5-1",
@@ -54,12 +54,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 2.92,
-        "cache_creation_1h": 4.672,
-        "cache_read": 0.0584,
-        "cached_input": 0.0584,
-        "input": 2.336,
-        "output": 11.68
+        "cache_creation": 2.99,
+        "cache_creation_1h": 4.784,
+        "cache_read": 0.0598,
+        "cached_input": 0.0598,
+        "input": 2.392,
+        "output": 11.96
       },
       "display_name": "Claude Fable 5.2",
       "id": "claude-fable-5-2",
@@ -76,12 +76,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 0.39375,
-        "cache_creation_1h": 0.63,
-        "cache_read": 0.0315,
-        "cached_input": 0.0315,
-        "input": 0.315,
-        "output": 1.575
+        "cache_creation": 0.39,
+        "cache_creation_1h": 0.624,
+        "cache_read": 0.0312,
+        "cached_input": 0.0312,
+        "input": 0.312,
+        "output": 1.56
       },
       "display_name": "Claude Haiku 4.5",
       "id": "claude-haiku-4-5",
@@ -124,12 +124,12 @@
         "threshold_tokens": 100000
       },
       "cost": {
-        "cache_creation": 0.036375,
-        "cache_creation_1h": 0.0582,
-        "cache_read": 0.00291,
-        "cached_input": 0.00291,
-        "input": 0.0291,
-        "output": 0.1455
+        "cache_creation": 0.0365,
+        "cache_creation_1h": 0.0584,
+        "cache_read": 0.00292,
+        "cached_input": 0.00292,
+        "input": 0.0292,
+        "output": 0.146
       },
       "display_name": "Claude Haiku 5.5",
       "id": "claude-haiku-5-5",
@@ -146,12 +146,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 2.25,
-        "cache_creation_1h": 3.6,
-        "cache_read": 0.18,
-        "cached_input": 0.18,
-        "input": 1.8,
-        "output": 9.0
+        "cache_creation": 2.10625,
+        "cache_creation_1h": 3.37,
+        "cache_read": 0.1685,
+        "cached_input": 0.1685,
+        "input": 1.685,
+        "output": 8.425
       },
       "display_name": "Claude Opus 4.6",
       "id": "claude-opus-4-6",
@@ -168,12 +168,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 1.81875,
-        "cache_creation_1h": 2.91,
-        "cache_read": 0.1455,
-        "cached_input": 0.1455,
-        "input": 1.455,
-        "output": 7.275
+        "cache_creation": 2.25,
+        "cache_creation_1h": 3.6,
+        "cache_read": 0.18,
+        "cached_input": 0.18,
+        "input": 1.8,
+        "output": 9.0
       },
       "display_name": "Claude Opus 4.7",
       "id": "claude-opus-4-7",
@@ -190,12 +190,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 1.81875,
-        "cache_creation_1h": 2.91,
-        "cache_read": 0.1455,
-        "cached_input": 0.1455,
-        "input": 1.455,
-        "output": 7.275
+        "cache_creation": 1.8375,
+        "cache_creation_1h": 2.94,
+        "cache_read": 0.147,
+        "cached_input": 0.147,
+        "input": 1.47,
+        "output": 7.35
       },
       "display_name": "Claude Opus 4.8",
       "id": "claude-opus-4-8",
@@ -212,12 +212,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 1.9,
-        "cache_creation_1h": 3.04,
-        "cache_read": 0.152,
-        "cached_input": 0.152,
-        "input": 1.52,
-        "output": 7.6
+        "cache_creation": 1.83125,
+        "cache_creation_1h": 2.93,
+        "cache_read": 0.1465,
+        "cached_input": 0.1465,
+        "input": 1.465,
+        "output": 7.325
       },
       "display_name": "Claude Opus 5",
       "id": "claude-opus-5",
@@ -234,12 +234,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 1.46,
-        "cache_creation_1h": 2.336,
-        "cache_read": 0.0584,
-        "cached_input": 0.0584,
-        "input": 1.168,
-        "output": 5.84
+        "cache_creation": 1.475,
+        "cache_creation_1h": 2.36,
+        "cache_read": 0.059,
+        "cached_input": 0.059,
+        "input": 1.18,
+        "output": 5.9
       },
       "display_name": "Claude Opus 5.5",
       "id": "claude-opus-5-5",
@@ -256,12 +256,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 1.815,
-        "cache_creation_1h": 2.904,
-        "cache_read": 0.0726,
-        "cached_input": 0.0726,
-        "input": 1.452,
-        "output": 7.26
+        "cache_creation": 1.98,
+        "cache_creation_1h": 3.168,
+        "cache_read": 0.0792,
+        "cached_input": 0.0792,
+        "input": 1.584,
+        "output": 7.92
       },
       "display_name": "Claude Opus 5.6",
       "id": "claude-opus-5-6",
@@ -278,12 +278,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 1.35,
-        "cache_creation_1h": 2.16,
-        "cache_read": 0.108,
-        "cached_input": 0.108,
-        "input": 1.08,
-        "output": 5.4
+        "cache_creation": 1.3125,
+        "cache_creation_1h": 2.1,
+        "cache_read": 0.105,
+        "cached_input": 0.105,
+        "input": 1.05,
+        "output": 5.25
       },
       "display_name": "Claude Sonnet 4.6",
       "id": "claude-sonnet-4-6",
@@ -300,12 +300,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 0.7275,
-        "cache_creation_1h": 1.164,
-        "cache_read": 0.0582,
-        "cached_input": 0.0582,
-        "input": 0.582,
-        "output": 2.91
+        "cache_creation": 0.7375,
+        "cache_creation_1h": 1.18,
+        "cache_read": 0.059,
+        "cached_input": 0.059,
+        "input": 0.59,
+        "output": 2.95
       },
       "display_name": "Claude Sonnet 5",
       "id": "claude-sonnet-5",
@@ -344,12 +344,12 @@
     {
       "context_tier_pricing": null,
       "cost": {
-        "cache_creation": 0.7275,
-        "cache_creation_1h": 1.164,
-        "cache_read": 0.0291,
-        "cached_input": 0.0291,
-        "input": 0.582,
-        "output": 2.91
+        "cache_creation": 0.7325,
+        "cache_creation_1h": 1.172,
+        "cache_read": 0.0293,
+        "cached_input": 0.0293,
+        "input": 0.586,
+        "output": 2.93
       },
       "display_name": "Claude Sonnet 5.6",
       "id": "claude-sonnet-5-6",
